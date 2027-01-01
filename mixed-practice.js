@@ -11,6 +11,6 @@ function checkMixed(j){
  if(ok)mixedDone.add(j);else mixedDone.delete(j);updatePracticeProgress();
 }
 function updatePracticeProgress(){
- document.querySelector('#progress').textContent=`${done.size} of ${sections[active].length} lesson checks · ${mixedDone.size} of ${mixedPractice[active].length} mixed practice checks`;
- document.querySelector('#start').disabled=done.size!==sections[active].length||mixedDone.size!==mixedPractice[active].length;
+ document.querySelector('#progress').textContent=`${done.size} of ${sections[active].length} lesson checks · ${referenceDone.size} of ${referenceChecks[active+1].qs.length} reference checks · ${mixedDone.size} of ${mixedPractice[active].length} mixed practice checks`;
+ document.querySelector('#start').disabled=done.size!==sections[active].length||referenceDone.size!==referenceChecks[active+1].qs.length||mixedDone.size!==mixedPractice[active].length;
 }
